@@ -21,11 +21,11 @@
 
 4. On the left pane, select **Applications**
 
-   ![Fig. 5 Console Builder - Select Applications](https://i.imgur.com/gdYG1ja.png)
+   ![Fig. 5 Console Builder - Select Applications](https://i.imgur.com/UNXliRG.png)
 
 5. Click on the **Security** tab and then click **Add**
 
-   ![Fig. 6 Console Builder - Applications/Security/Add](https://i.imgur.com/BzFIBOw.png)
+   ![Fig. 6](https://i.imgur.com/LJCpWTF.png)
 
 6. Scroll down and select **SMS_TaskSequencePackage**
 
@@ -42,12 +42,12 @@
 9. Select the Detail Panel tab and click Add TabPage
      - This will create a new tab called TabPage [No Title]
    
-   ![Fig. 10 Console Builder - New TabPage](https://i.imgur.com/AAYV0JO.png)
+   ![Fig. 10 Console Builder - New TabPage](https://i.imgur.com/L9c2oOu.png)
 
 10. Edit the Display Name for this tab > check **Run Query on this Tab** and click **Configure...**
      - For this instance, I use 'Referenced Task Sequences'. Feel free to name it however you'd prefer.
 
-    ![Fig. 11 Console Builder - New Tab Properties](https://i.imgur.com/ad7MKoL.png)
+    ![Fig. 11 Console Builder - New Tab Properties](https://i.imgur.com/dhdQv3O.png)
 
 11. Click the drop down and select **SMS_TaskSequencePackage**. Right-click on **Root **and select **New**
 
@@ -57,7 +57,7 @@
 
     `SELECT DISTINCT tsp.* FROM SMS_ObjectContentExtraInfo content INNER JOIN SMS_TaskSequencePackageReference ts ON ts.RefPackageID = content.PackageID INNER JOIN SMS_TaskSequencePackage tsp ON tsp.PackageID = ts.PackageID INNER JOIN SMS_Application app ON app.LocalizedDisplayname = content.SoftwareName WHERE content.Softwarename = '##SUB:LocalizedDisplayName##'`
 
-    ![Fig. 13](https://i.imgur.com/CkuG1HN.png)
+    ![Fig. 13](https://i.imgur.com/triPHyA.png)
 
 13. Select the appropriate fields to display.  I prefer Name and Object Path.
 
@@ -66,7 +66,7 @@
 14. Click OK and Exit Console Builder (it automatically saves the settings)
 15. Open the SCCM/ConfigMgr console > Click Software Library > Applications and you'll see the newly created tab in the details pane after selecting an application
 
-    ![Fig. 15](https://i.imgur.com/ZK5lAws.png)
+    ![Fig. 15](https://i.imgur.com/vX5Q3jw.png)
 
 16. Final Result
     
