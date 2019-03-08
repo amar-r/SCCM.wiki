@@ -31,7 +31,7 @@
 
    ![Fig. 7 Console Builder - Applications/Security/Add/Select](https://i.imgur.com/qofOvgB.png)
 
-7. Select **Read **and **ReadPolicy**, then click OK
+7. Select **Read** and **ReadPolicy**, then click OK
 
    ![Fig. 8 Console Builder - Applications/Security/Add/Select/TaskSequence/Roles](https://i.imgur.com/VEVtxYJ.png)
 
@@ -49,11 +49,11 @@
 
     ![Fig. 11 Console Builder - New Tab Properties](https://i.imgur.com/dhdQv3O.png)
 
-11. Click the drop down and select **SMS_TaskSequencePackage**. Right-click on **Root **and select **New**
+11. Click the drop down and select **SMS_TaskSequencePackage**. Right-click on **Root** and select **New**
 
     ![Fig. 12 Console Builder - Query Settings](https://i.imgur.com/3K09KtN.png)
 
-12. Select **SMS_TaskSequencePackage **for the Display Class.  Select **WQL** for the Query Language. Copy and Paste the following into the Query Field. 
+12. Select **SMS_TaskSequencePackage** for the Display Class.  Select **WQL** for the Query Language. Copy and Paste the following into the Query Field. 
 
     `SELECT DISTINCT tsp.* FROM SMS_ObjectContentExtraInfo content INNER JOIN SMS_TaskSequencePackageReference ts ON ts.RefPackageID = content.PackageID INNER JOIN SMS_TaskSequencePackage tsp ON tsp.PackageID = ts.PackageID INNER JOIN SMS_Application app ON app.LocalizedDisplayname = content.SoftwareName WHERE content.Softwarename = '##SUB:LocalizedDisplayName##'`
 
